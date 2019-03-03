@@ -1,6 +1,7 @@
 The `allcities` library makes it easy to work with the cities of the world. When working with this library, you are working primarily with two types of objects.
 
 **CityCollection**: A CityCollection is a set-like container that contains City objects.
+
 **City**: A City is an object that represents a city. Contains the following properties
 ```
 {'admin1_code': 'CA',
