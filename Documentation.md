@@ -1,5 +1,3 @@
-Welcome to the allcities wiki!
-
 The `allcities` library makes it easy to work with the cities of the world. When working with this library, you are working primarily with two types of objects.
 
 **CityCollection**: A CityCollection is a set-like container that contains City objects.
